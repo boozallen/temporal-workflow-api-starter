@@ -163,8 +163,7 @@ regardless of which repo you're in:
 
 1. Open a pull request from your fork's branch to `upstream/develop`
 2. Fill out the PR template checklist
-3. Wait for CI checks to pass
-4. A maintainer will review your PR — only designated maintainers have merge rights
+3. A maintainer will review your PR — only designated maintainers have merge rights
 
 ### What to Expect
 
@@ -175,15 +174,13 @@ regardless of which repo you're in:
 
 ## Review and Merge Process
 
-This project uses a maintainer-controlled merge model:
+This project uses a maintainer-controlled merge model. The ruleset on `develop` enforces
+the following:
 
-- Only designated maintainers (defined in [`.github/CODEOWNERS`](.github/CODEOWNERS))
-  can merge pull requests
-- At least two approving reviews are required
-- At least one CODEOWNERS review is required
-- All CI checks must pass before merge
+- Only maintainers with write access can merge pull requests
+- At least one approving review is required
 - Stale approvals are dismissed when new commits are pushed
-- No bypass is allowed — maintainers follow the same review process
+- Force pushes and branch deletion are blocked
 
 ## Reporting Security Issues
 
