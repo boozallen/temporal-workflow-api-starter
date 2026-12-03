@@ -3,7 +3,7 @@
 ## Supported Versions
 
 This repository is a fork-and-customize template rather than a released library. Only the
-latest release receives security updates. Once you fork it, your
+latest release on the default branch receives security updates. Once you fork it, your
 fork is yours to maintain — security fixes made here do not propagate to existing forks,
 so track this repository if you want to pick them up.
 

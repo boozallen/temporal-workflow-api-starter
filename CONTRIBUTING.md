@@ -37,8 +37,7 @@ This is a Python project managed with [uv](https://docs.astral.sh/uv/) and
 picks satisfies that.
 
 ```bash
-cp env.template .env
-just setup          # uv sync --group dev --group test, then uv lock
+just setup          # install dependencies, create .env if missing, uv lock
 just check          # verify the setup
 ```
 
@@ -104,7 +103,7 @@ Run `just check` locally before opening a PR — nothing else will run it for yo
 - `just check` does not call `sync` — `uv run` auto-syncs on every invocation, so a cold
   clone can run it directly.
 - `--strict-markers` is on, so a new marker has to be registered before use; run
-  `pytest --markers` to see the current set.
+  `uv run pytest --markers` to see the current set.
 - `just lint` runs ruff plus the narrow bandit command-injection sink set
   (`B602,B603,B605,B607`), so the local gate exercises the same sinks a security review
   will look at.
@@ -115,8 +114,6 @@ These conventions are shared across the sibling repos
 (`temporal-workflow-worker-starter`, `strands-base-agent`), so a recipe body reads the same
 regardless of which repo you're in:
 
-- Every recipe invokes its tool as plain `uv run <tool> ...`, with no `--group` flag and no
-  `python -m` wrapper
 - `just clean` removes `build/`, `dist/`, `htmlcov/`, `*.egg-info/`, `.pytest_cache/`,
   `.ruff_cache/`, `.coverage`, `__pycache__/`, and `*.pyc`, then prints
   `Cleaned build artifacts`. It skips `.venv/` so a clean does not invalidate the
@@ -165,7 +162,7 @@ regardless of which repo you're in:
 - Keep template code generic — placeholder names like `MyWorkflow` are deliberate and
   match the worker starter, and a change that hardcodes one domain's endpoints or
   workflow names makes the template worse for everyone else
-- Ensure all checks pass before requesting review
+- Ensure `just check` passes before requesting review
 
 ## Submitting a Pull Request
 
@@ -185,7 +182,6 @@ regardless of which repo you're in:
 This project uses a maintainer-controlled merge model. The ruleset on `develop` enforces
 the following:
 
-- Only maintainers with write access can merge pull requests
 - At least one approving review is required
 - Stale approvals are dismissed when new commits are pushed
 - Force pushes and branch deletion are blocked
@@ -198,8 +194,8 @@ See [SECURITY.md](SECURITY.md) for instructions on reporting vulnerabilities pri
 
 ## Questions
 
-Open an issue or start a discussion for help with contributions or with adapting the
-template to your use case.
+Open an issue for help with contributions or with adapting the template to your use
+case.
 
 ## License
 
