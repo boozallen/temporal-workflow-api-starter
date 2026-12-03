@@ -49,8 +49,16 @@ Running the API against a local Temporal server additionally needs the
 [Temporal CLI](https://docs.temporal.io/cli), and Docker with Compose if you run the API
 in a container:
 
+Start the Temporal dev server in its own terminal. It runs in the foreground until you
+stop it with Ctrl+C:
+
 ```bash
 temporal server start-dev   # Temporal dev server on localhost:7233
+```
+
+Then start the API from a second terminal:
+
+```bash
 just dev                    # API with autoreload on http://localhost:8000, no Docker
 just up                     # or: API container (expects Temporal on localhost:7233)
 just logs                   # follow container output
