@@ -2,7 +2,7 @@ openapi: 3.1.0
 info:
   title: Workflow API
   description: REST API for managing Temporal workflows with foundry-temporal
-  version: 1.0.0
+  version: 1.0.1
 paths:
   /health:
     get:

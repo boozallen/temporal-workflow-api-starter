@@ -4,7 +4,7 @@ build-backend = "setuptools.build_meta"
 
 [project]
 name = "temporal_workflow_api_starter"
-version = "1.0.0"
+version = "1.0.1"
 description = "Template: FastAPI gateway for Temporal workflows - customize for your project"
 authors = [{ name = "Booz Allen Hamilton" }]
 readme = "README.md"
@@ -22,8 +22,6 @@ dependencies = [
 
     # Foundry Temporal patterns
     "foundry-temporal>=4.0.0,<5.0.0",
-    # Imported directly (src/config.py, src/models.py) and also pulled in by
-    # foundry-temporal; tool.uv.sources routes it to the artifactory index.
     "foundry-agent-core>=1.4.0,<2.0.0",
 
     # Essential for FastAPI APIs
@@ -72,7 +70,7 @@ constraint-dependencies = [
 
 [tool.uv.sources]
 foundry-agent-core = {url = "https://github.com/boozallen/foundry-agent-packages/releases/download/foundry-agent-core/v1.4.0/foundry_agent_core-1.4.0-py3-none-any.whl"}
-foundry-temporal = {url = "https://github.com/boozallen/temporal-packages/releases/download/foundry-temporal/v4.0.0/foundry_temporal-4.0.0-py3-none-any.whl"}
+foundry-temporal = {url = "https://github.com/boozallen/temporal-packages/releases/download/foundry-temporal/v4.0.1/foundry_temporal-4.0.1-py3-none-any.whl"}
 
 [tool.setuptools.packages.find]
 where = ["."]

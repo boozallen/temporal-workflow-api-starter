@@ -1,6 +1,6 @@
 # Temporal Workflow API Starter
 
-![Version](https://img.shields.io/badge/version-1.0.0-blue)
+![Version](https://img.shields.io/badge/version-1.0.1-blue)
 ![Python](https://img.shields.io/badge/python-3.15-blue)
 ![License: Apache 2.0](https://img.shields.io/badge/license-Apache%202.0-blue)
 
@@ -245,8 +245,10 @@ temporal-workflow-api-starter/
 │   ├── endpoints.md          # Detailed endpoint documentation
 │   └── deployment.md         # Deployment guide
 │
-└── .github/workflows/
-    └── release.yml           # Release workflow
+└── .github/
+    ├── CODEOWNERS
+    ├── ISSUE_TEMPLATE/
+    └── pull_request_template.md
 ```
 
 ## Key Features

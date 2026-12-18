@@ -2,7 +2,7 @@
   "info": {
     "name": "Temporal Workflow API",
     "description": "TEMPLATE: API gateway for Temporal workflow management operations.\n\n✅ READY TO TEST:\n1. Health checks work immediately\n2. Template workflow: 'MyWorkflow' (includes HITL + Mock Agent patterns)\n3. Environment pre-configured with signals and queries for testing\n\n🚀 QUICK START:\n1. Set apiAuthToken in the environment to your API_AUTH_TOKEN (/workflows/* requests are rejected without it)\n2. Test health checks to verify API connectivity\n3. Start MyWorkflow - demonstrates both Human-in-the-Loop and Agent integration\n4. Deploy worker services using temporal-workflow-worker-starter template to execute workflows\n\n💡 MyWorkflow demonstrates both design document requirements: HITL patterns and Mock Agent integration.",
-    "version": "1.0.0",
+    "version": "1.0.1",
     "schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json"
   },
   "auth": {

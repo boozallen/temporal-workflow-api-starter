@@ -221,7 +221,7 @@ Basic API health status.
   "status": "healthy",
   "service": "workflow-api",
   "timestamp": "2025-01-01T12:00:00Z",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "dependencies": {}
 }
 ```
@@ -239,7 +239,7 @@ Comprehensive health check with all dependency details.
   "status": "healthy",
   "service": "workflow-api",
   "timestamp": "2025-01-01T12:00:00Z",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "dependencies": {
     "temporal": {
       "service": "temporal",
@@ -264,7 +264,7 @@ Temporal-specific connectivity check.
   "status": "healthy",
   "service": "temporal",
   "timestamp": "2025-01-01T12:00:00Z",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "dependencies": {}
 }
 ```
@@ -299,7 +299,7 @@ instance stays in service; monitors should alert on `dependencies.temporal`.
   "status": "healthy",
   "service": "workflow-api",
   "timestamp": "2025-01-01T12:00:00Z",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "dependencies": {
     "temporal": "connected"
   }
@@ -312,7 +312,7 @@ instance stays in service; monitors should alert on `dependencies.temporal`.
   "status": "unhealthy",
   "service": "workflow-api",
   "timestamp": "2025-01-01T12:00:00Z",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "dependencies": {
     "temporal": "disconnected"
   }
